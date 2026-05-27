@@ -9,3 +9,9 @@ body{
     background:#f4f4f4;
     height:100%;   
 }
+
+nav{
+    background:blue;
+    padding:15px 20px;
+    border-radius:5px;
+   }
