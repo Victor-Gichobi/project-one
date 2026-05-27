@@ -51,3 +51,14 @@ nav ul{
     width: 100px;
     background-color: rgb(124, 124, 243);
 }
+
+.right-info{
+    margin-left: auto;
+    display:flex;
+    gap:40px;
+}
+  @media screen and (max-width: 1000px){
+        .right-info{
+            display: none;
+        }
+     }
