@@ -62,3 +62,18 @@ nav ul{
             display: none;
         }
      }
+
+ .page-one{
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    padding: 20px;
+   background-color: rgb(245, 242, 239);    
+   }
+    @media screen and (max-width: 600px){
+        .page-one{
+        flex-direction: column;
+        }
+     }
+    
+     
