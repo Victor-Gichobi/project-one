@@ -76,4 +76,87 @@ nav ul{
         }
      }
     
-     
+ .left-section{
+     display:flex;
+    flex-direction:column;
+    gap:20px;
+}    
+
+.first-pic{
+    height:400px;
+    width: 400px;
+    display: flex;
+}
+
+.table-content {
+   display: flex;
+   flex-direction: column;
+}
+
+.first-pic img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.second-pic{
+    height:283px;
+    width: 400px;
+    display: flex;
+}
+.second-pic img{
+    height: 100%;
+    width: 100%;
+}
+
+.third-pic{
+    height: auto;
+    width:100%;
+    top:200px;
+    font-family:"Bebas Neue", sans-serif;
+}
+
+.th-pic{
+  height: 468px;
+  width: 100%;
+  max-width: 940px;
+}
+
+.th-pic img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.third-pic h2{
+    font-size:clamp(40px, 6vw, 80px);
+}
+ @media screen and (max-width: 600px){
+        .third-pic{
+        display: none;
+        }
+     }
+
+.latter-div{
+  
+    overflow: hidden;
+    background-color:  rgb(245, 242, 239);
+}
+
+.visual{
+    height: 360px;
+    
+    padding: 10px;
+}
+
+.visual img{
+     height: 100%;
+     width: 100%;
+     object-fit: cover;
+}
+
+.visual-one img{
+    height: auto;
+    width: 100%;
+    object-fit: cover;
+     color: #d1cbcb;
+}
