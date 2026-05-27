@@ -45,3 +45,9 @@ nav ul{
     gap:30px;
     padding:10px 20px;
 }
+
+.icon img{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(124, 124, 243);
+}
