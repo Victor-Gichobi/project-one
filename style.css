@@ -25,3 +25,13 @@ nav a{
     font-weight:bold;
      }
 
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+ @media screen and (max-width: 1000px){
+    nav a{
+        padding: 8px;
+    }
+}
